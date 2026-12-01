@@ -12,10 +12,10 @@ int main() {
     std::cout << "-------------------------------\n";
 
     if (firstNumber > secondNumber) {
-        std::cout << "Наименьшее число: "<< secondNumber;
+        std::cout << "Наименьшее число: "<< secondNumber << "\n";
     } else if (firstNumber < secondNumber){
-        std::cout << "Наименьшее число: "<< firstNumber;
+        std::cout << "Наименьшее число: "<< firstNumber << "\n";
     } else {
-        std::cout << "Числа равны!";
+        std::cout << "Числа равны!" << "\n";
     }
 }
